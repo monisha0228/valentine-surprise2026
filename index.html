@@ -1,0 +1,264 @@
+<!DOCTYPE html>  <html>  
+<head>  
+<title>Valentine Surprise</title>  <style>  
+  
+body{  
+    margin:0;  
+    font-family:Arial;  
+    text-align:center;  
+}  
+  
+.page{  
+    display:none;  
+    min-height:100vh;  
+    padding:20px;  
+}  
+  
+/* CONSTANT RESPONSIVE IMAGE */  
+  
+.topImage{  
+    width:95%;  
+    max-width:320px;  
+    height:auto;  
+    border-radius:15px;  
+    margin-top:10px;  
+}  
+  
+/* BUTTONS */  
+  
+button{  
+    padding:12px 25px;  
+    margin:10px;  
+    font-size:18px;  
+    border:none;  
+    border-radius:10px;  
+    background:#ff4081;  
+    color:white;  
+}  
+  
+.para{  
+    width:92%;  
+    max-width:700px;  
+    margin:auto;  
+    font-size:18px;  
+    margin-top:20px;  
+    line-height:1.8;  
+    text-align:justify;  
+}  
+  
+/* ORIGINAL MENU STYLE */  
+  
+.menu a{  
+    display:block;  
+    margin:15px auto;  
+    padding:12px;  
+    width:250px;  
+    font-size:20px;  
+    background:#ff99bb;  
+    border-radius:10px;  
+}  
+  
+/* LETTER MENU STYLE */  
+  
+.menuLetters{  
+    margin-top:30px;  
+}  
+  
+.menuLetters span{  
+    font-size:60px;  
+    margin:15px;  
+    cursor:pointer;  
+    display:inline-block;  
+}  
+  
+/* BACKGROUNDS */  
+  
+.home{ background:#ffe6f2; }  
+.menuPage{ background:#fff0f5; }  
+.rose{ background:#ffd6e0; }  
+.propose{ background:#e6ccff; }  
+.teddy{ background:#fff0b3; }  
+.choco{ background:#d9b38c; }  
+.hug{ background:#cce6ff; }  
+.kiss{ background:#ffcccc; }  
+.valentine{ background:#ffb3d9; }  
+.final{ background:#e6ffe6; }  
+  
+/* EMOJI FALL */  
+  
+.fall{  
+ position:fixed;  
+ top:-10px;  
+ font-size:30px;  
+ animation: fall 4s linear;  
+}  
+  
+@keyframes fall{  
+ from{ top:-10px; }  
+ to{ top:100%; }  
+}  
+  
+textarea{  
+    width:95%;  
+    max-width:550px;  
+    height:120px;  
+    font-size:16px;  
+}  
+  
+</style>  </head>  <body onload="startHomeRain()">  <!----- HOME ----->  <div id="home" class="page home" style="display:block">  <img class="topImage"  
+src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=500&q=60">
+
+<h1>Can you be my Valentine? ❤️</h1>  <button onclick="yes()">YES</button>
+<button onclick="no()">NO</button>
+
+</div>  <!----- MENU ----->  <div id="menu" class="page menuPage">  <img class="topImage"  
+src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=500&q=60">
+
+<h1>Open Your Letters 💌</h1>  <div class="menuLetters">  
+<span onclick="openPage('rose')">💌</span>  
+<span onclick="openPage('propose')">💌</span>  
+<span onclick="openPage('teddy')">💌</span>  
+<span onclick="openPage('choco')">💌</span>  
+<span onclick="openPage('hug')">💌</span>  
+<span onclick="openPage('kiss')">💌</span>  
+<span onclick="openPage('valentine')">💌</span>  
+</div>  </div>  <!----- ALL DAY PAGES (UNCHANGED) ----->  <div id="rose" class="page rose">  
+<img class="topImage"  
+src="https://images.unsplash.com/photo-1496062031456-07b8f162a322?auto=format&fit=crop&w=500&q=60">  
+<h1>Happy Rose Day 🌹</h1>  
+<p class="para">A rose is a symbol of love, beauty and deep emotions. Just like this rose, you bring color and fragrance into my life. From the day you entered my world, everything became brighter and happier. Every petal of this rose carries my feelings for you. On this special Rose Day I want to tell you that you are the most precious person in my life. May our love always bloom fresh and beautiful like these roses 🌹❤️</p>  
+<button onclick="openPage('menu')">Back</button>  
+</div>  <div id="propose" class="page propose">  
+<img class="topImage"  
+src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=500&q=60">  
+<h1>Happy Propose Day 💍</h1>  
+<p class="para">Today is the day to say what my heart feels every single moment. You are not just someone I love, you are my happiness and my safe place. Life feels perfect when I imagine a future with you. So on this special day I want to ask you – will you be mine forever? I promise to care for you, support you and love you in every phase of life. Choosing you will always be my favorite decision 💖</p>  
+<button onclick="openPage('menu')">Back</button>  
+</div>  <div id="teddy" class="page teddy">  
+<img class="topImage"  
+src="https://static.toiimg.com/thumb/msid-74043966,width-1280,height-720,imgsize-694334,resizemode-6,overlay-toi_sw,pt-32,y_pad-40/photo.jpg">  
+<h1>Happy Teddy Day 🧸</h1>  
+<p class="para">This cute teddy is a small reminder of how cute and special you are to me. Whenever you feel sad or alone, hug a teddy and imagine it is me hugging you. I wish I could always stay with you like this soft teddy. You make my life warm, comfortable and full of love. Thank you for being the sweetest person in my life 🧸💕</p>  
+<button onclick="openPage('menu')">Back</button>  
+</div>  <div id="choco" class="page choco">  
+<img class="topImage"  
+src="https://vivagifts.in/wp-content/uploads/2022/01/Heart-of-chocolates.jpeg">  
+<h1>Happy Chocolate Day 🍫</h1>  
+<p class="para">Chocolates are sweet, but you are the sweetest part of my life. Just like chocolates make every mood better, you make my whole life better. Every moment spent with you feels sweet and memorable. Thank you for filling my life with love and sweetness. May our relationship always remain as sweet as chocolate 🍫💝</p>  
+<button onclick="openPage('menu')">Back</button>  
+</div>  <div id="hug" class="page hug">  
+<img class="topImage"  
+src="https://static.vecteezy.com/system/resources/thumbnails/055/467/133/small_2x/sweet-illustration-of-a-couple-hugging-expressing-love-affection-and-romantic-connection-vector.jpg">  
+<h1>Happy Hug Day 🫂</h1>  
+<p class="para">Your hug is the safest and warmest place for me. Whenever you hug me, all my worries disappear. It gives me comfort, love and strength. I wish I could stay in your arms forever. Thank you for giving me the best hugs in the world 💞</p>  
+<button onclick="openPage('menu')">Back</button>  
+</div>  <div id="kiss" class="page kiss">  
+<img class="topImage"  
+src="https://media.craiyon.com/2025-04-02/5Oy5WkfAQAKTv5yVDUKIoA.webp">  
+<h1>Happy Kiss Day 😘</h1>  
+<p class="para">A kiss is the most beautiful expression of love. It speaks the language that words cannot. Your kisses make me feel special and deeply loved. They remind me how strong our bond is. Sending you all my love and endless kisses 💋</p>  
+<button onclick="openPage('menu')">Back</button>  
+</div>  <div id="valentine" class="page valentine">  
+<img class="topImage"  
+src="https://www.wishesmsg.com/wp-content/uploads/Happy-Valentines-Day-My-Love-Image.jpg">  
+<h1>Happy Valentine’s Day ❤️</h1>  
+<p class="para">Finally the most awaited day of love is here. Thank you for being my partner, my best friend and my happiness. Every day with you feels like a beautiful dream. I want to spend not only this day but my entire life with you. No matter what happens, my love for you will never change. Happy Valentine’s Day to my forever person 💖</p>  
+<button onclick="openPage('final')">Finish</button>  
+</div>  <!----- FINAL PAGE ----->  <div id="final" class="page final">  <h1>Your Experience 💌</h1>  <textarea id="msg" placeholder="Write your feelings here..."></textarea>  <br><br>
+
+<button onclick="save()">Submit</button>
+
+<p id="reply"></p>  <p style="margin-top:20px;font-size:18px;">  
+Take a screenshot of this page and send to WhatsApp: <b>9487662077</b>  
+</p>  </div>  <script>  
+  function startHomeRain(){  
+  
+ clearInterval(rainInterval);  
+  
+ rainInterval=setInterval(function(){  
+  
+ let emojis = ["🩵","🖤"];  
+  
+ let e=document.createElement("div");  
+ e.innerHTML = emojis[Math.floor(Math.random()*2)];  
+ e.classList.add("fall");  
+ e.style.left=Math.random()*100+"%";  
+ document.body.appendChild(e);  
+  
+ setTimeout(()=>{ e.remove(); },4000);  
+  
+ },300);  
+  
+}  
+  
+function openPage(id){  
+  
+ let pages=document.getElementsByClassName("page");  
+  
+ for(let i=0;i<pages.length;i++){  
+     pages[i].style.display="none";  
+ }  
+  
+ document.getElementById(id).style.display="block";  
+  
+ if(id=="menu") startRain("💌");  
+  
+ if(id=="rose") startRain("🌹");  
+ if(id=="propose") startRain("💍");  
+ if(id=="teddy") startRain("🧸");  
+ if(id=="choco") startRain("🍫");  
+ if(id=="hug") startRain("🫂");  
+ if(id=="kiss") startRain("😘");  
+ if(id=="valentine") startRain("❤️");  
+  
+}  
+function yes(){  
+ openPage("menu");  
+ startRain("💌");  
+}  
+  
+function yes(){  
+ openPage("menu");  
+ startRain("💌");  
+}  
+  
+function no(){  
+ alert("No option not allowed 😜 Try again!");  
+}  
+  
+let rainInterval;  
+  
+function startRain(emoji){  
+  
+ clearInterval(rainInterval);  
+  
+ rainInterval=setInterval(function(){  
+  
+ let e=document.createElement("div");  
+ e.innerHTML=emoji;  
+ e.classList.add("fall");  
+ e.style.left=Math.random()*100+"%";  
+ document.body.appendChild(e);  
+  
+ setTimeout(()=>{ e.remove(); },4000);  
+  
+ },300);  
+  
+}  
+  
+function save(){  
+  
+ let m=document.getElementById("msg").value;  
+  
+ if(m==""){  
+  alert("Please write something 😊");  
+ }  
+ else{  
+  document.getElementById("reply").innerHTML=  
+  "Your message saved ❤️<br><br>"+m;  
+ }  
+  
+}  
+  
+</script>  </body>  
+</html>
